@@ -13,6 +13,7 @@ import {
 } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { reportInterval } from './report-interval';
 import type {
   AttachmentView,
   Directory,
@@ -489,10 +490,7 @@ export class App implements OnInit {
   }
   async loadReport() {
     const q = new URLSearchParams({
-      start: new Date(this.reportStart + 'T00:00:00').toISOString(),
-      end: new Date(
-        new Date(this.reportEnd + 'T00:00:00').getTime() + 86400000,
-      ).toISOString(),
+      ...reportInterval(this.reportStart, this.reportEnd),
       excludeNonWork: String(this.excludeNonWork),
     });
     if (this.reportTeam) q.set('teamId', this.reportTeam);

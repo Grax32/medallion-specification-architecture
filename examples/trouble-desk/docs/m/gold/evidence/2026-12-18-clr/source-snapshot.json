@@ -1,0 +1,303 @@
+{
+  "base_commit": "e75745752eda3950a85e164aa089b1cc461a3f49811bdfeeba3d345108cc3958",
+  "observed_at_utc": "2026-12-18T17:59:22.264227+00:00",
+  "hash_algorithm": "SHA-256",
+  "scope": "All tracked trouble-desk input files and resulting documentation/code additions; excludes evidence artifacts to avoid self-reference. Null input hashes denote new files.",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "input_sha256": "9da9f138fbb2074914f992f223bbdeeb8bd99bc073ebe7b41e4369ac71022b2e",
+      "result_sha256": "9da9f138fbb2074914f992f223bbdeeb8bd99bc073ebe7b41e4369ac71022b2e"
+    },
+    {
+      "path": ".env.example",
+      "input_sha256": "e1f191d0dcb361b502bb8f47a08a42582beb021a2ec6fdbaa2de5e9e16f33292",
+      "result_sha256": "e1f191d0dcb361b502bb8f47a08a42582beb021a2ec6fdbaa2de5e9e16f33292"
+    },
+    {
+      "path": ".gitignore",
+      "input_sha256": "69894b6f677af01b0b3f60d32249a4b50c90c96068d0a0cbd7dafddf1d2c6bdc",
+      "result_sha256": "69894b6f677af01b0b3f60d32249a4b50c90c96068d0a0cbd7dafddf1d2c6bdc"
+    },
+    {
+      "path": ".prettierrc.json",
+      "input_sha256": "e2ebbf7ce11a05be3dbc5aff5fc4724021701e72b9b90d1108e1eb9b9dee57ab",
+      "result_sha256": "e2ebbf7ce11a05be3dbc5aff5fc4724021701e72b9b90d1108e1eb9b9dee57ab"
+    },
+    {
+      "path": "Dockerfile",
+      "input_sha256": "f9c5badb26ea4588a71bcd816bdbed1b77b45d43cfeb297c0d9dbf57d7c3457e",
+      "result_sha256": "f9c5badb26ea4588a71bcd816bdbed1b77b45d43cfeb297c0d9dbf57d7c3457e"
+    },
+    {
+      "path": "README.md",
+      "input_sha256": "49d4d97e8521f59c37090076c137b5d03dc7eae058da461b6edf09495b520789",
+      "result_sha256": "49d4d97e8521f59c37090076c137b5d03dc7eae058da461b6edf09495b520789"
+    },
+    {
+      "path": "apps/api/package.json",
+      "input_sha256": "d538b016ff6d1c63749d3e80425650fdb58a4b001e70925b4fd6d8d0ba8b8a5f",
+      "result_sha256": "7bcd9c6d864415b766bc7cda638d5f4205246f8d46e8eb36e7bc42e0dc3e0804"
+    },
+    {
+      "path": "apps/api/src/app.ts",
+      "input_sha256": "1710245fbf5e4869c8fec5c79a9e3cd86a7b359138e98fb6f7d2b85d0b38d4d1",
+      "result_sha256": "1710245fbf5e4869c8fec5c79a9e3cd86a7b359138e98fb6f7d2b85d0b38d4d1"
+    },
+    {
+      "path": "apps/api/src/auth.ts",
+      "input_sha256": "f79c89ac227fed7a8d17719e397205b04b5064bacedbd9bc517fba83155178c7",
+      "result_sha256": "f79c89ac227fed7a8d17719e397205b04b5064bacedbd9bc517fba83155178c7"
+    },
+    {
+      "path": "apps/api/src/controllers.ts",
+      "input_sha256": "c67874dbb9fc69ea11cc849dd7829d499f07dbfa68c02a166bd36f29fcc3bb4c",
+      "result_sha256": "c67874dbb9fc69ea11cc849dd7829d499f07dbfa68c02a166bd36f29fcc3bb4c"
+    },
+    {
+      "path": "apps/api/src/database-cli.ts",
+      "input_sha256": "573f4330d8b1055ddafdad328234f1a5aef9c693c9efced679e8a219f01f2f17",
+      "result_sha256": "573f4330d8b1055ddafdad328234f1a5aef9c693c9efced679e8a219f01f2f17"
+    },
+    {
+      "path": "apps/api/src/database.ts",
+      "input_sha256": "9c2b3682c41f2dd6094e6a98d695a02f1804d9ccdc0f2dd6af2eb969e48d80b5",
+      "result_sha256": "9c2b3682c41f2dd6094e6a98d695a02f1804d9ccdc0f2dd6af2eb969e48d80b5"
+    },
+    {
+      "path": "apps/api/src/domain.ts",
+      "input_sha256": "159391fb4efb1a2024f9be925c8fe75988095e82c7e79757f3344dc9202acaa6",
+      "result_sha256": "159391fb4efb1a2024f9be925c8fe75988095e82c7e79757f3344dc9202acaa6"
+    },
+    {
+      "path": "apps/api/src/entities.ts",
+      "input_sha256": "b2739cdf9709cf959b9082c57f953f73e8d0f680b43cce58916ea4c775f58c7b",
+      "result_sha256": "b2739cdf9709cf959b9082c57f953f73e8d0f680b43cce58916ea4c775f58c7b"
+    },
+    {
+      "path": "apps/api/src/files.service.ts",
+      "input_sha256": "5bc6d5239588db5913560bf92ea66b6197fdc0456bb1856f277fa33ab1d3d126",
+      "result_sha256": "5bc6d5239588db5913560bf92ea66b6197fdc0456bb1856f277fa33ab1d3d126"
+    },
+    {
+      "path": "apps/api/src/jobs.ts",
+      "input_sha256": "8126bd975388369d2b54caa679b988088f954b665b122825ffa681f2fd6ca6da",
+      "result_sha256": "8126bd975388369d2b54caa679b988088f954b665b122825ffa681f2fd6ca6da"
+    },
+    {
+      "path": "apps/api/src/main.ts",
+      "input_sha256": "58d495f575fdc1a2f632dfca5592d2c35556f913b57164219ec3ba09f12309e5",
+      "result_sha256": "58d495f575fdc1a2f632dfca5592d2c35556f913b57164219ec3ba09f12309e5"
+    },
+    {
+      "path": "apps/api/src/migrations/Migration20261210000100.ts",
+      "input_sha256": "125678007378361450915888274e21a6373b7fd9a51b161fd646d1a2b8d71f52",
+      "result_sha256": "125678007378361450915888274e21a6373b7fd9a51b161fd646d1a2b8d71f52"
+    },
+    {
+      "path": "apps/api/src/migrations/Migration20261210000200.ts",
+      "input_sha256": "af49e829e445f73479395637ec5d6a04db4a2269f138abbffb57d15e5198c7f8",
+      "result_sha256": "af49e829e445f73479395637ec5d6a04db4a2269f138abbffb57d15e5198c7f8"
+    },
+    {
+      "path": "apps/api/src/migrations/Migration20261210000300.ts",
+      "input_sha256": "e2feb0594ea7db26621abb0f692a45513c591e91fc55949028cd483af915f07f",
+      "result_sha256": "e2feb0594ea7db26621abb0f692a45513c591e91fc55949028cd483af915f07f"
+    },
+    {
+      "path": "apps/api/src/oidc.ts",
+      "input_sha256": "cce273a3317c830ddd2c5a34fd48903cbc0bba95d97fedd7069993306b46a9d5",
+      "result_sha256": "cce273a3317c830ddd2c5a34fd48903cbc0bba95d97fedd7069993306b46a9d5"
+    },
+    {
+      "path": "apps/api/src/provision.ts",
+      "input_sha256": "986318f1de35c80e37fa72c8b667f0947857383411db4701401d4c83f2b290fb",
+      "result_sha256": "986318f1de35c80e37fa72c8b667f0947857383411db4701401d4c83f2b290fb"
+    },
+    {
+      "path": "apps/api/src/schemas.ts",
+      "input_sha256": "30d5204ca634026d74fd40785b3cbf5ae97f29ee6e4d0a0ec1c0cffac2f81870",
+      "result_sha256": "30d5204ca634026d74fd40785b3cbf5ae97f29ee6e4d0a0ec1c0cffac2f81870"
+    },
+    {
+      "path": "apps/api/src/seed.ts",
+      "input_sha256": "d18d278961846f5f9b2f73c6081a7f71e417f4794a2d74de278ade73512dafc9",
+      "result_sha256": "d18d278961846f5f9b2f73c6081a7f71e417f4794a2d74de278ade73512dafc9"
+    },
+    {
+      "path": "apps/api/src/support.service.ts",
+      "input_sha256": "1e82b5abfdf3fcf5d205f937bd9f9bead4efdaa3f0893dfcdd14f944e4c47630",
+      "result_sha256": "1e82b5abfdf3fcf5d205f937bd9f9bead4efdaa3f0893dfcdd14f944e4c47630"
+    },
+    {
+      "path": "apps/api/src/tickets.service.ts",
+      "input_sha256": "de8a436d5c120e010ac761054df1a4de02929bd665e19fefb4a3616fcd8eb7c8",
+      "result_sha256": "de8a436d5c120e010ac761054df1a4de02929bd665e19fefb4a3616fcd8eb7c8"
+    },
+    {
+      "path": "apps/api/src/worker.ts",
+      "input_sha256": "1c5f478b6ab8c823f8e566d85dfb02db6bbbf331b15d71e4d6ff92281f6d1743",
+      "result_sha256": "1c5f478b6ab8c823f8e566d85dfb02db6bbbf331b15d71e4d6ff92281f6d1743"
+    },
+    {
+      "path": "apps/api/test/domain.test.ts",
+      "input_sha256": "62b8aa9b13c4ff8bd9d1b72eec0d560430c45b3efa02de209ec9b58e306031ac",
+      "result_sha256": "62b8aa9b13c4ff8bd9d1b72eec0d560430c45b3efa02de209ec9b58e306031ac"
+    },
+    {
+      "path": "apps/api/test/report-interval.test.ts",
+      "input_sha256": null,
+      "result_sha256": "738822081591f8aa672d20f97a5baaf58859171e1bb26642052aa844a15d25ec"
+    },
+    {
+      "path": "apps/api/tsconfig.json",
+      "input_sha256": "7e494af001e92229056a9ceefc069df9343a4da56309d1849c69cc9f9b60c73e",
+      "result_sha256": "7e494af001e92229056a9ceefc069df9343a4da56309d1849c69cc9f9b60c73e"
+    },
+    {
+      "path": "apps/web/angular.json",
+      "input_sha256": "c45b2be8c10664e9a5bc4402a436e883d9d225d44f6edb7b953ab30650411828",
+      "result_sha256": "c45b2be8c10664e9a5bc4402a436e883d9d225d44f6edb7b953ab30650411828"
+    },
+    {
+      "path": "apps/web/nginx.conf",
+      "input_sha256": "eeb0cdf8ff7ac15d4441f76b7e94b7e317acefd8c9b9c00f329129aa46ee594e",
+      "result_sha256": "eeb0cdf8ff7ac15d4441f76b7e94b7e317acefd8c9b9c00f329129aa46ee594e"
+    },
+    {
+      "path": "apps/web/package.json",
+      "input_sha256": "6ce04464a0779ca9d8f1a726d5941533ce6da09b9d7bbd3f20859c5ac7c60e8e",
+      "result_sha256": "6ce04464a0779ca9d8f1a726d5941533ce6da09b9d7bbd3f20859c5ac7c60e8e"
+    },
+    {
+      "path": "apps/web/proxy.conf.json",
+      "input_sha256": "a2d89d36d8686c0a728548a74ac57416143c6fba66e8aa36a67d5eef4acc28c2",
+      "result_sha256": "a2d89d36d8686c0a728548a74ac57416143c6fba66e8aa36a67d5eef4acc28c2"
+    },
+    {
+      "path": "apps/web/src/app.html",
+      "input_sha256": "ab8c7e6d2e1e83881e7add800fb1439088f8f61d8c6208e116137238a3242c92",
+      "result_sha256": "ab8c7e6d2e1e83881e7add800fb1439088f8f61d8c6208e116137238a3242c92"
+    },
+    {
+      "path": "apps/web/src/index.html",
+      "input_sha256": "cdaee2f92b2e085ed38750e525f6846d462b06538bf08f91e59b5645984e0bef",
+      "result_sha256": "cdaee2f92b2e085ed38750e525f6846d462b06538bf08f91e59b5645984e0bef"
+    },
+    {
+      "path": "apps/web/src/main.ts",
+      "input_sha256": "7058a53199a74446bacbbbae522fb2e2eaea9d6cae1af5d5d30fd85608c6acc2",
+      "result_sha256": "88a3abecc9a45fcd03f161892a61258a24a5763c5699ecfa111391140658bc6d"
+    },
+    {
+      "path": "apps/web/src/report-interval.ts",
+      "input_sha256": null,
+      "result_sha256": "e2d0345f802b2006810d1ffb7ded76e60d784dec898efbbc5aa2697b7d3c5610"
+    },
+    {
+      "path": "apps/web/src/styles.css",
+      "input_sha256": "88ff49d296f2cfd97fc61f3815df1272a84e703a4e1dad02bcda69c645034a3b",
+      "result_sha256": "88ff49d296f2cfd97fc61f3815df1272a84e703a4e1dad02bcda69c645034a3b"
+    },
+    {
+      "path": "apps/web/tsconfig.json",
+      "input_sha256": "ac2438c06fd363eaf69d2929cfe40e4ee863b7e6907a8b36351427febf8ce77d",
+      "result_sha256": "ac2438c06fd363eaf69d2929cfe40e4ee863b7e6907a8b36351427febf8ce77d"
+    },
+    {
+      "path": "compose.yaml",
+      "input_sha256": "b026a32f177894ac35ce94b8fb6e01175a0281dc3357bb51f8b4c755077097e6",
+      "result_sha256": "b026a32f177894ac35ce94b8fb6e01175a0281dc3357bb51f8b4c755077097e6"
+    },
+    {
+      "path": "docs/m/README.md",
+      "input_sha256": "5c1bab3c19a24dd482af5e094d1c89d42ba3b5f54298887ff8827e24afe7bcd3",
+      "result_sha256": "4b79556e0501c6f86a8d93aad97f09f55cc6d2d9039de9789f0de4732da71a78"
+    },
+    {
+      "path": "docs/m/bronze/trouble-ticketing-system.md",
+      "input_sha256": "8fb530356a7182ec9206fe4ef1ca43cee133fbe0be58fa7fa06290150374570b",
+      "result_sha256": "8fb530356a7182ec9206fe4ef1ca43cee133fbe0be58fa7fa06290150374570b"
+    },
+    {
+      "path": "docs/m/gold/actual-state.md",
+      "input_sha256": null,
+      "result_sha256": "b231425985a27eec3a1a7c145591d4c7b5daee5e55c1ebec9d33d46e5bd4b645"
+    },
+    {
+      "path": "docs/m/gold/implementation-status.md",
+      "input_sha256": "5bf15f0339ff6095a2eee0017997e74eb50e6e141394f970c8a2dc162643cec7",
+      "result_sha256": "4925849e2f06bef0be1ae4b34df092ec29f0b30db62d19eaff0c83639a90be55"
+    },
+    {
+      "path": "docs/m/gold/trouble-ticketing-system-implementation-plan.md",
+      "input_sha256": "673ca62d6468de773965d25d8df47a9d2a9fa74fe4ee7b22cfdb7f78d6fcb90a",
+      "result_sha256": "12c7055cb49db2beedfadac847b4bd7068db67d32fa0b97ce77cbb76c1ed873a"
+    },
+    {
+      "path": "docs/m/reconciliation.md",
+      "input_sha256": null,
+      "result_sha256": "92f0bc0b2c1dd255988cede0b27639dee8eb94c674c2b5f09081144d2a22d548"
+    },
+    {
+      "path": "docs/m/silver/trouble-ticketing-system-project-plan.md",
+      "input_sha256": "964ed255a04a3c644b03cf1f94cab9a5db1e6a2a163326b2a5d16164f9f5202b",
+      "result_sha256": "4b0aa5261cea668e1873b40cded723ad193f95b9cfaa4ed3f05f80a230b89e20"
+    },
+    {
+      "path": "package-lock.json",
+      "input_sha256": "af391037486d381f36cc4e86794ef6239bcd25d23390c5a362489a10886075d9",
+      "result_sha256": "af391037486d381f36cc4e86794ef6239bcd25d23390c5a362489a10886075d9"
+    },
+    {
+      "path": "package.json",
+      "input_sha256": "3d76ef3f94c412dbdcdc7fe6db8c0615c4c901fe8f349a3f5d4f7178a28cbc15",
+      "result_sha256": "3d76ef3f94c412dbdcdc7fe6db8c0615c4c901fe8f349a3f5d4f7178a28cbc15"
+    },
+    {
+      "path": "packages/contracts/package.json",
+      "input_sha256": "4b806342f7a61215a01d46713521fb2b3f03587d2c6ffa0e13b7a32526db9110",
+      "result_sha256": "4b806342f7a61215a01d46713521fb2b3f03587d2c6ffa0e13b7a32526db9110"
+    },
+    {
+      "path": "packages/contracts/src/index.ts",
+      "input_sha256": "20fb0f5fb7eabf7e70b1acb51423583ea2541afef741a415f4c88286040d7800",
+      "result_sha256": "20fb0f5fb7eabf7e70b1acb51423583ea2541afef741a415f4c88286040d7800"
+    },
+    {
+      "path": "packages/contracts/tsconfig.json",
+      "input_sha256": "aa4451b1280c5f7e75a724014bcc2e070329846ac42402d2d8c1669fec14e00d",
+      "result_sha256": "aa4451b1280c5f7e75a724014bcc2e070329846ac42402d2d8c1669fec14e00d"
+    },
+    {
+      "path": "scripts/browser.ts",
+      "input_sha256": "4b707c6d23b34456e7790afc794492300227e88b86e6a8cb24b7becf62e691dd",
+      "result_sha256": "4b707c6d23b34456e7790afc794492300227e88b86e6a8cb24b7becf62e691dd"
+    },
+    {
+      "path": "scripts/integration.ts",
+      "input_sha256": "987a0238719207433b69ffe63d9f57709c38c5b71be72cf64a5e90fe8c24df15",
+      "result_sha256": "987a0238719207433b69ffe63d9f57709c38c5b71be72cf64a5e90fe8c24df15"
+    },
+    {
+      "path": "scripts/local-postgres.ts",
+      "input_sha256": "9d21ab65bcff7c83b31dd7f0ad37ed8b33fb179d0abadd4831101fa6c55054ce",
+      "result_sha256": "9d21ab65bcff7c83b31dd7f0ad37ed8b33fb179d0abadd4831101fa6c55054ce"
+    },
+    {
+      "path": "scripts/oidc-check.ts",
+      "input_sha256": "a5cd82187f1e212e6f5407aa45c8d77d559c5b29dd8c12499e3a0615b8ea37e0",
+      "result_sha256": "a5cd82187f1e212e6f5407aa45c8d77d559c5b29dd8c12499e3a0615b8ea37e0"
+    },
+    {
+      "path": "scripts/scanner-check.ts",
+      "input_sha256": "5c462412000802ad6ba672b751c341e489afffd878992604bd2233d080cf6050",
+      "result_sha256": "5c462412000802ad6ba672b751c341e489afffd878992604bd2233d080cf6050"
+    },
+    {
+      "path": "tsconfig.json",
+      "input_sha256": "91f0babcc56dca1268830353a87af5a3d7c134383d9031b1383d8f8174ed96fb",
+      "result_sha256": "91f0babcc56dca1268830353a87af5a3d7c134383d9031b1383d8f8174ed96fb"
+    }
+  ]
+}

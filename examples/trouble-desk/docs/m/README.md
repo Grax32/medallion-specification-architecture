@@ -21,11 +21,12 @@ Apply this path to individual features as the application evolves; it does not r
 
 The medallion process includes recurring comparison and remediation between adjacent layers, not just initial refinement. Run these reviews as features enter or change, during implementation, and at regular project checkpoints. Agree on the checkpoint cadence for the project; this guide does not prescribe a calendar schedule.
 
-| Comparison       | Questions to resolve                                                                                                                                                  | Remediation                                                                                                                                                                                                   |
-| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Bronze to Silver | Does the application vision cover the relevant source intent? Are requirements missing, contradictory, outdated, or expanded without a basis?                         | Clarify sources, incorporate missing behavior, resolve contradictions, and make scope decisions explicit. Archive Bronze material only when it no longer applies.                                             |
-| Silver to Gold   | Does the desired software specify the application behavior completely and consistently? Are technical details, implementation work, or verification criteria missing? | Correct the software specification and work items. Feed decisions that change application behavior back into Silver.                                                                                          |
-| Gold to software | Does the implementation match the desired software? What is incomplete, different, defective, or unverified?                                                          | Implement or correct the software, verify behavior, and update Gold progress with evidence and remaining gaps. Revise desired behavior only through an explicit decision, not merely to match what was built. |
+| Boundary | Comparison | Corrective output |
+| --- | --- | --- |
+| Interpretive | Bronze ↔ Silver: preserve source meaning, coverage and uncertainty in both directions. | Clarify intent, correct interpretation, expose unsupported assumptions. |
+| Specification | Silver ↔ Gold Desired: specify application behavior with traceable, checkable predicates. | Correct proposals, record unresolved decisions and authorized policy changes. |
+| Conformance | Gold Desired ↔ Gold Actual: compare desired predicates with scoped observations. | Record supported matches, confirmed mismatches and unknowns; derive corrective work. |
+| Observational | Gold Actual ↔ application: verify the evidence still describes the inspected source/environment. | Refresh observations and revision pins; distinguish static inferences from executed checks. |
 
 For each review, report the differences and their impact, record the remediation and its status against the affected feature or requirement, perform the work, and compare again to verify closure. Documentation gaps require documentation changes; implementation gaps require software changes and verification. Carry unresolved items in Gold progress when they affect delivery rather than treating the comparison report itself as completion.
 
@@ -50,6 +51,8 @@ Gold includes both the desired software and progress toward it. A desired specif
 The current files divide those responsibilities:
 
 - [Desired software baseline](gold/trouble-ticketing-system-implementation-plan.md): concrete intended behavior, technical contracts, acceptance checks, and delivery items.
+- [Gold Actual](gold/actual-state.md): observed properties, source pins, current check outputs, and evidence limits; kept separate from Desired.
+- [Cross-layer reconciliation](reconciliation.md): property traces, all four boundary assessments, stable findings, corrective work, and closure criteria.
 - [Implementation status and progress](gold/implementation-status.md): implemented capabilities, validation evidence and its limits, differences from the desired baseline, remaining work, and readiness gates.
 
 Read and maintain these together. Progress belongs to the Gold desired view even when tracked in a companion file. Link status to the affected requirements or work items; a documented deviation does not by itself change the desired behavior or establish acceptance.

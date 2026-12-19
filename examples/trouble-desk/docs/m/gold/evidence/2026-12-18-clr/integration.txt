@@ -1,0 +1,32 @@
+npm notice run trouble-desk@0.1.0 test:integration
+npm notice run npm run build -w @desk/contracts && TSX_TSCONFIG_PATH=apps/api/tsconfig.json node --import tsx scripts/integration.ts
+npm notice run @desk/contracts@0.1.0 build
+npm notice run tsc -p tsconfig.json
+[migrator] Processing 'Migration20261210000100'
+[migrator] Applied 'Migration20261210000100'
+[migrator] Processing 'Migration20261210000200'
+[migrator] Applied 'Migration20261210000200'
+[migrator] Processing 'Migration20261210000300'
+[migrator] Applied 'Migration20261210000300'
+PASS migration and seed are repeatable
+PASS session login, cookie authentication, and profiles
+PASS unauthenticated and CSRF requests rejected
+PASS simultaneous idempotent creation commits once; mismatched retry rejected
+PASS requester, unrelated user, and admin-only access boundaries
+PASS internal note denied and omitted from requester timeline
+PASS agent claim, stale version rejection, and transition replay
+PASS concurrent different mutations reject a stale write without losing the winner
+PASS resolution requirements, confirmation, closed immutability, and preserved reopen cycles
+PASS outbox processing delivers notifications without duplicate sends
+PASS overdue targets generate one breach and deduplicated escalation per target/team
+PASS report fixtures reconcile initial resolution and reopened breaches
+PASS last-lead, owner-deactivation, and self-role-change safeguards
+PASS transfer revokes source-team access while preserving requester access
+PASS internal files remain hidden and quarantined when scanner fails; scan job retries
+PASS scanner protocol handles clean/rejected results and permits authenticated non-cacheable download only after a clean scan
+PASS worker automatically closes continuously resolved tickets
+PASS logout invalidates the server-side session
+PASS priority-ordered cursor pagination and priority target recalculation from original cycle start
+PASS OIDC signed identity, PKCE, state/nonce/signature validation, one-time flow, and subject-only provisioning
+
+20 PostgreSQL/API integration scenarios passed.

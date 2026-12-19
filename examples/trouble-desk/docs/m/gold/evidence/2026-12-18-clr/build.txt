@@ -1,0 +1,20 @@
+npm notice run trouble-desk@0.1.0 build
+npm notice run npm run build -w @desk/contracts && npm run build -w @desk/api && npm run build -w @desk/web
+npm notice run @desk/contracts@0.1.0 build
+npm notice run tsc -p tsconfig.json
+npm notice run @desk/api@0.1.0 build
+npm notice run tsc -p tsconfig.json
+npm notice run @desk/web@0.1.0 build
+npm notice run ng build
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size | Estimated transfer size
+main-YOFGOXJT.js    | main          | 235.55 kB |                62.09 kB
+styles-H3FE672X.css | styles        |  15.27 kB |                 3.64 kB
+
+                    | Initial total | 250.82 kB |                65.73 kB
+
+Application bundle generation complete. [4.376 seconds] - 2026-12-18T17:56:59.993Z
+
+Output location: /home/grax32/dev-other/tmp/medallion-specification-architecture/examples/trouble-desk/apps/web/dist
+

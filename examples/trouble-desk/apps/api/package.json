@@ -9,7 +9,7 @@
     "worker": "TSX_TSCONFIG_PATH=tsconfig.json node --import tsx --env-file=../../.env src/worker.ts",
     "migrate": "TSX_TSCONFIG_PATH=tsconfig.json node --import tsx --env-file=../../.env src/database-cli.ts migrate",
     "seed": "TSX_TSCONFIG_PATH=tsconfig.json node --import tsx --env-file=../../.env src/database-cli.ts seed",
-    "test": "TSX_TSCONFIG_PATH=tsconfig.json node --import tsx test/domain.test.ts",
+    "test": "TSX_TSCONFIG_PATH=tsconfig.json node --import tsx --test test/*.test.ts",
     "bootstrap": "TSX_TSCONFIG_PATH=tsconfig.json node --import tsx --env-file=../../.env src/database-cli.ts bootstrap"
   },
   "dependencies": {

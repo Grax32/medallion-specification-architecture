@@ -6,7 +6,15 @@ This document supplies the progress component of the [Gold desired software view
 
 This repository now contains a runnable application baseline. It has not completed the gold plan's production launch gates. The selected stack is Node 24, Angular 21, NestJS 11, npm workspaces, PostgreSQL 18, and MikroORM 6.6. Docker Compose describes the development deployment. PostgreSQL also supplies transactional jobs; Redis is not required.
 
-## Delivered
+## Current CLR assessment — 2026-12-18
+
+[Gold Actual](actual-state.md) separates observed properties and evidence from the proposed desired baseline. [Reconciliation](../reconciliation.md) compares all four boundaries, gives P01–P12 source traces, and records CLR-01–CLR-11 with responsible roles and closure criteria.
+
+Fresh local checks and their exact results are in the [evidence ledger](actual-state.md#evidence-ledger). The review corrected browser-local report date bounds across daylight saving changes (CLR-08). It also found missing grouped-volume reporting (CLR-06), missing selected-timezone support (CLR-07), and unassessed job-lease equivalence (CLR-10), in addition to previously documented differences. G03–G08 describe a functional baseline, not complete delivery of every proposed contract.
+
+The validation narrative below predates this reconciliation and had no pinned execution record. Read it as historical implementation context; current supported claims are limited to the Actual ledger. Docker/browser/external operational evidence was not refreshed here. Remaining pilot and launch gates still apply.
+
+## Implemented baseline (partial against Desired)
 
 - Requester and team queues with authorized filters, priority ordering, and cursor pagination.
 - Ticket submission, unique references, ownership, team transfer, lifecycle rules, resolution outcomes, closure, and reopening with separate work cycles.
@@ -48,7 +56,7 @@ Build, type, formatting, and dependency checks are available as root npm scripts
 | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | G01        | Technology choices implemented; named organizational owners and environment approval remain open.                                                                                                                                               |
 | G02        | Data model, migrations, UI flows, shared types, and generated API reference implemented; the API reference is not an exhaustive response/error schema contract.                                                                                 |
-| G03–G08    | Functional application baseline implemented, with the differences above.                                                                                                                                                                        |
+| G03–G08    | Functional application baseline implemented, with the differences above and open CLR-05/06/07/09/10; not all acceptance predicates are delivered.                                                                                                                                                                        |
 | G09        | Automated local checks implemented. Container startup, a real identity-provider deployment, real ClamAV service integration, workload targets, full accessibility review, backup restoration, and release rollback exercises remain unverified. |
 | G10        | User pilot, training, scorecard review, and launch approval have not taken place.                                                                                                                                                               |
 

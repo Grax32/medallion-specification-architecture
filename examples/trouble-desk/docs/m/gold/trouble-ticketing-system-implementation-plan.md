@@ -6,6 +6,8 @@ Sources: [Silver project plan](../silver/trouble-ticketing-system-project-plan.m
 
 This is the desired software baseline in the [medallion documentation model](../README.md). Its companion [implementation status](implementation-status.md) records progress, implemented differences, validation evidence, and remaining work. Read both to understand the Gold view; desired behavior is not a claim that it has been delivered or verified.
 
+CLR reviewed this proposal on 2026-12-18: [property traces, discrepancies and corrective work](../reconciliation.md). [Gold Actual](actual-state.md) records source-pinned observations separately. P01–P12 identify scoped property families in this baseline; CLR-01–CLR-11 track reconciliation outcomes. Existing deviations remain open until verified corrections or explicit authorized decisions resolve them. This review does not approve proposed policies or weaken acceptance gates.
+
 ## 1. Delivery Contract
 
 Deliver a browser application for one organization that supports authenticated ticket submission, team queues, ownership, public comments, internal notes, attachments, resolution, closure, reopening, escalation, and basic reporting.

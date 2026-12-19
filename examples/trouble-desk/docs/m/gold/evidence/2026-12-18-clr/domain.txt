@@ -1,0 +1,16 @@
+npm notice run trouble-desk@0.1.0 test
+npm notice run npm run build -w @desk/contracts && npm run test -w @desk/api
+npm notice run @desk/contracts@0.1.0 build
+npm notice run tsc -p tsconfig.json
+npm notice run @desk/api@0.1.0 test
+npm notice run TSX_TSCONFIG_PATH=tsconfig.json node --import tsx --test test/*.test.ts
+✔ test/domain.test.ts (1638.676958ms)
+✔ test/report-interval.test.ts (485.434213ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1654.659167

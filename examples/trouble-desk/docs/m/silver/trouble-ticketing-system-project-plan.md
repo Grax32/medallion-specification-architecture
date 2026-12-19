@@ -9,6 +9,21 @@ Build a trouble ticketing system that gives users a reliable way to request help
 
 This document is the maintained Silver application vision under the [medallion documentation model](../README.md). It synthesizes the active Bronze definition into proposed application behavior, scope, acceptance criteria, and supporting delivery milestones. Roles and policies below are planning assumptions to validate before implementation. Technology choices, staffing, dates, and service targets remain open.
 
+## CLR policy refinement trace — 2026-12-18
+
+[Cross-layer reconciliation](../reconciliation.md) pins the reviewed source revision and records gaps. Bronze remains the source of core workflow intent. The following are **proposed refinements**, not stakeholder decisions. They make the Gold proposals visible in the application vision without treating implementation as approval. Existing working assumptions and decision questions remain open until the responsible roles decide them.
+
+| Silver concern | Proposed application behavior in Gold | Required authority |
+| --- | --- | --- |
+| Permissions and ownership | Team membership gates staff access; admin alone grants no ticket access; owners persist outside New; transfers remove source-team access (§2). | Product owner + support lead |
+| Lifecycle and resolution | Five statuses; required public summary and outcome; seven elapsed days to auto-close; Closed reopening within 30 days; new cycles retain history (§2). | Product owner + support lead |
+| Priorities and escalation | Critical/High/Normal/Low impact definitions; first public staff response; elapsed-time targets, no pauses; snapshot each cycle and deduplicate lead escalation (§2). | Product owner + support lead |
+| Attachments and retention | Bounded allowlisted uploads, quarantine, immutable parent visibility and authenticated downloads; temporary deletion hold pending retention decision (§2/5/6). | Product owner + security/data owner |
+| Reports and local time | Explicit timing cohorts, current-team attribution, category/priority/date volume groups and selected timezone (§3/7). Recurring-problem meaning is still undefined (CLR-01). | Product owner + support lead |
+| Operations and acceptance | Provisional capacity/recovery targets and pilot scorecard (§8/10/11); technology choices are observed in Actual, not organizational hosting approval. | Technical lead + operations + product owner |
+
+Gold's exact limits, durations and contracts remain inspectable in the [desired baseline](../gold/trouble-ticketing-system-implementation-plan.md). Product changes require coordinated Silver/Gold updates. The [Actual record](../gold/actual-state.md) and CLR findings distinguish implemented behavior, confirmed differences and unknown evidence; they do not supersede this draft vision.
+
 ## Success Measures
 
 - Requesters can submit tickets and see their current status and public updates.

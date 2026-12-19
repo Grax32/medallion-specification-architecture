@@ -1,0 +1,4 @@
+npm notice run trouble-desk@0.1.0 format:check
+npm notice run prettier --check "apps/**/*.{ts,html,css,json}" "packages/**/*.ts" "scripts/*.ts"
+Checking formatting...
+All matched files use Prettier code style!

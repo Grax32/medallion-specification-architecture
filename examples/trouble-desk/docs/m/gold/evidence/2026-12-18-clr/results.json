@@ -1,0 +1,47 @@
+{
+  "observed_at_utc": "2026-12-18T17:59:22.264227+00:00",
+  "working_directory": "examples/trouble-desk",
+  "node": "v24.18.0",
+  "npm": "12.2.3",
+  "checks": [
+    {
+      "command": "npm test",
+      "exit_code": 0,
+      "output": "domain.txt",
+      "output_sha256": "e9ee12c21e09b5febf713ca76c315bcd779f7b51115dc5c28f9e0fc9093099ea",
+      "output_modified_at_utc": "2026-12-18T17:56:39.943769+00:00"
+    },
+    {
+      "command": "npm run test:integration",
+      "exit_code": 0,
+      "output": "integration.txt",
+      "output_sha256": "ca7875f30b99597008278ec518841ae154eac2c533278c1946824954d70a1a39",
+      "output_modified_at_utc": "2026-12-18T17:56:42.323963+00:00"
+    },
+    {
+      "command": "npm run build",
+      "exit_code": 0,
+      "output": "build.txt",
+      "output_sha256": "3b300b2a961eca59a4765079e8f7d737296a5d734c145ae8f63783ce80a0545c",
+      "output_modified_at_utc": "2026-12-18T17:56:59.997492+00:00"
+    },
+    {
+      "command": "npm run typecheck",
+      "exit_code": 0,
+      "output": "typecheck.txt",
+      "output_sha256": "0b6389ca27e06ee94c5f67ecdf07a231c4fe94e1468733e4cb99d57b5a2fb29c",
+      "output_modified_at_utc": "2026-12-18T17:56:45.576226+00:00"
+    },
+    {
+      "command": "npm run format:check",
+      "exit_code": 0,
+      "output": "format.txt",
+      "output_sha256": "5ee935bc4dc9824f0a2c2dc5ad3b4680b6d908620bea9a10495d69c7f47a007f",
+      "output_modified_at_utc": "2026-12-18T17:58:49.604700+00:00"
+    }
+  ],
+  "limitations": [
+    "Integration initially failed to bind loopback inside the sandbox; an authorized unsandboxed rerun passed.",
+    "No Docker, browser, real organizational identity/scanner, workload, accessibility, restore, rollback or pilot verification in this run."
+  ]
+}
